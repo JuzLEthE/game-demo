@@ -1,6 +1,6 @@
 # AGENTS.md — 项目工作约定（所有 bot / worker 必读）
 
-版本: v0.1 | 维护: 制作人 bot | 更新: 2026-12-27
+版本: v0.2 | 维护: 制作人 bot | 更新: 2026-12-27
 
 ## 0. 先读什么（不要凭记忆或聊天转述）
 
@@ -17,8 +17,8 @@
 
 ## 项目一句话
 
-类幸存者（Survivors-like）单机游戏，Windows 平台，引擎 Godot 4.x；
-当前处于需求探索阶段，玩法/美术/音效方向待主人拍板后写入 `docs/GDD.md`。
+《Fantasy Survivors》—— 2D 单机动作 RPG + 生存 Roguelite + 刷图 Build 构筑游戏，Windows 平台，引擎 Godot 4.x（待锁定版本）；
+当前处于**设计记录已入档、待主人签字确认**阶段（见 `docs/GDD.md` v0.4、`docs/design/open-questions.md`），确认前不得开工实现。
 
 ## 环境与验证命令
 
